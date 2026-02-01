@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Rohan Bhai!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@400;600;800&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENTRY SCREEN -->
+    <div id="entryScreen" class="entry-screen">
+        <div class="entry-glow"></div>
+        <p class="entry-hint">🎂 Someone special is waiting…</p>
+        <button type="button" id="startBtn" class="start-btn" aria-label="Start celebration">
+            <span class="start-btn-text">Touch करके धमाका करो!</span>
+            <span class="start-btn-emoji">🎉</span>
+        </button>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="content" id="content" hidden>
+
+        <header class="hero">
+            <h1 class="title">Happy Birthday</h1>
+            <h2 class="name">Rohan Bhai</h2>
+            <p class="wish wish-hero">🎂 मेरे प्यारे भाई, मेरी जान 🤗</p>
+        </header>
+
+        <section class="quotes-section">
+            <div class="typewriter-wrap">
+                <div class="typewriter" aria-live="polite">
+                    "Is saal teri zindagi mein sirf roshni ho,
+                    Har din naye sapne aur nayi khushiyaan ho.
+                    Jo bhi mushkilein aayein,
+                    Tu unhe apni muskaan se hara de.
+                    Aur haan…
+                    Ek aisi ladki mile jo sirf saath hi na chale,
+                    Balki har mod pe tera haath thaame." 🤍✨
+
+                    "Rohan Bhai…
+                    Tu sirf dost nahi, ek feeling hai.
+                    Jab life heavy ho jaati hai na,
+                    Tu hi woh banda hai jo bina bole sab samajh leta hai.
+                    Tu meri strength hai, meri vibe,
+                    Aur hamesha rahega mera asli YARRR." 🔥🤗
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="slideshow" role="img" aria-label="Birthday photos">
+                <img src="photos/1.jpeg" alt="Rohan - Photo 1">
+                <img src="photos/2.jpeg" alt="Rohan - Photo 2">
+                <img src="photos/3.jpeg" alt="Rohan - Photo 3">
+            </div>
+        </section>
+
+        <footer class="sign-off">
+            <p class="wish">Tere bhai ki taraf se... hamesha wala pyaar ❤️🔥</p>
+            <button type="button" id="replayBtn" class="replay-btn" aria-label="More celebration">🎉 Phir se dhamaaka!</button>
+        </footer>
+
+        <button type="button" id="musicBtn" class="music-btn hide" aria-label="Play music">🎵</button>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
